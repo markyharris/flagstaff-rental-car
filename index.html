@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flagstaff Rental Car — Free Pickup, Greater Flagstaff Area</title>
+<meta name="description" content="Flagstaff Rental Car: locally owned car, SUV, truck and luxury rentals serving Flagstaff, Winslow, Williams and the Grand Canyon. Free pickup in the greater Flagstaff area. Call (928) 233-4245 for reservations.">
+<link rel="icon" type="image/png" href="https://static.wixstatic.com/media/d9b1cb_0423a6b76b37435c93c729cc45460f15~mv2.png/v1/fill/w_444,h_239,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/FRC_logo.png">
+<meta name="theme-color" content="#ffffff">
+<style>
+  :root{
+    --green:#17663a; --green-dark:#0f4d2a; --maroon:#7b2231;
+    --ink:#22302a; --muted:#5c6f66; --bg:#f7f5f0; --card:#ffffff;
+    --line:#ddd8cc; --amber:#e8a33d;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  a{color:var(--green-dark)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+
+  header.site{background:#fff;border-bottom:3px solid var(--green);position:sticky;top:0;z-index:10}
+  .bar{display:flex;align-items:center;gap:18px;padding:10px 0;flex-wrap:wrap}
+  .bar img.logo{height:64px;width:auto;display:block}
+  nav.main{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap;font-family:Arial,Helvetica,sans-serif;font-size:14px}
+  nav.main a{color:var(--ink);text-decoration:none;font-weight:bold}
+  nav.main a:hover{color:var(--green)}
+  .callbtn{font-family:Arial,Helvetica,sans-serif;background:var(--maroon);color:#fff;text-decoration:none;
+    padding:10px 16px;border-radius:8px;font-weight:bold;font-size:15px;white-space:nowrap}
+  .callbtn:hover{background:#5f1824}
+
+  .hero{position:relative;color:#fff;text-align:center}
+  .hero img.bg{width:100%;height:380px;object-fit:cover;display:block}
+  .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,40,24,.25),rgba(10,40,24,.55))}
+  .hero .inner{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+  .hero h1{font-size:40px;margin:0 0 8px;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+  .hero p.serve{font-size:19px;margin:0 0 16px;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+  .badges{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:20px}
+  .badge{background:rgba(255,255,255,.92);color:var(--green-dark);font-family:Arial,Helvetica,sans-serif;
+    font-size:13.5px;font-weight:bold;padding:7px 13px;border-radius:20px}
+  .hero .callbtn{font-size:17px;padding:13px 22px}
+
+  section{padding:44px 0 8px}
+  h2{font-size:27px;color:var(--green-dark);margin:0 0 6px;letter-spacing:.5px}
+  h2 + .rule{width:64px;height:3px;background:var(--amber);margin:0 0 18px}
+  h3{color:var(--green-dark);margin:0 0 8px;font-size:19px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;
+    box-shadow:0 2px 10px rgba(30,50,40,.06)}
+  .card ul{margin:6px 0 0;padding-left:18px}
+  .card img{width:100%;height:170px;object-fit:cover;border-radius:8px;margin-bottom:12px}
+  .note{font-style:italic;color:var(--muted)}
+  table.fees{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  table.fees td{padding:9px 14px;border-bottom:1px solid var(--line);font-size:15.5px}
+  table.fees tr td:last-child{text-align:right;font-weight:bold;white-space:nowrap}
+  table.fees tr:last-child td{border-bottom:none}
+  ul.loc{list-style:none;margin:0;padding:0}
+  ul.loc li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+  ul.loc li b{color:var(--green-dark)}
+  .cta-line{text-align:center;font-size:19px;margin:22px 0 4px}
+  .cta-line a{color:var(--maroon);font-weight:bold;text-decoration:none}
+
+  @media (max-width:560px){
+    table.fees td{padding:8px 10px;font-size:14.5px}
+    table.fees tr td:last-child{white-space:normal}
+  }
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media (max-width:760px){.contact-grid{grid-template-columns:1fr}.hero h1{font-size:30px}.hero img.bg{height:300px}}
+  .contact-grid iframe{width:100%;height:100%;min-height:320px;border:0;border-radius:12px}
+  form.msg label{display:block;font-family:Arial,Helvetica,sans-serif;font-size:13.5px;font-weight:bold;margin:10px 0 4px}
+  form.msg input,form.msg textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font-size:15px;font-family:Arial,Helvetica,sans-serif}
+  form.msg button{margin-top:14px;background:var(--green);color:#fff;border:0;padding:11px 22px;border-radius:8px;
+    font-size:15px;font-weight:bold;cursor:pointer;font-family:Arial,Helvetica,sans-serif}
+  form.msg button:hover{background:var(--green-dark)}
+  .big-contact{font-size:18px;line-height:1.7}
+  .big-contact a{font-weight:bold;text-decoration:none}
+
+  footer.site{margin-top:48px;background:var(--green-dark);color:#e9f2ec;padding:26px 0;text-align:center;font-size:15px}
+  footer.site a{color:#fff}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="#home"><img class="logo" src="https://static.wixstatic.com/media/d9b1cb_0423a6b76b37435c93c729cc45460f15~mv2.png/v1/fill/w_444,h_239,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/FRC_logo.png" alt="Flagstaff Rental Car — Free Pickup, Greater Flagstaff Area"></a>
+    <nav class="main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#locations">Locations</a>
+      <a href="#vehicles">Vehicles</a>
+      <a href="#why">Why Rent With Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="callbtn" href="tel:+19282334245">(928) 233-4245</a>
+  </div>
+</header>
+
+<div class="hero" id="home">
+  <img class="bg" src="https://static.wixstatic.com/media/d9b1cb_3b98e932388e4447b28d359fd1ab7655~mv2.jpg/v1/fill/w_862,h_587,al_c,lg_1,q_85,enc_avif,quality_auto/d9b1cb_3b98e932388e4447b28d359fd1ab7655~mv2.jpg" alt="The San Francisco Peaks above Flagstaff">
+  <div class="shade"></div>
+  <div class="inner">
+    <h1>WELCOME TO FLAGSTAFF RENTAL CAR</h1>
+    <p class="serve">Serving Flagstaff, Winslow, Williams and Grand Canyon, Amtrak Station</p>
+    <div class="badges">
+      <span class="badge">Free Pickup — Greater Flagstaff Area</span>
+      <span class="badge">After Hours Service Available</span>
+    </div>
+    <a class="callbtn" href="tel:+19282334245">Call (928) 233-4245 for Reservations</a>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <h2>ABOUT US</h2><div class="rule"></div>
+    <h3>Our Story</h3>
+    <p>We were frustrated by the lack of vehicles available in the Flagstaff area for rentals. So we took it upon ourselves to try to help increase the availability and overall mix of vehicles.</p>
+    <p>We rent the full range of vehicles from Compacts to SUVs and Trucks as well as Luxury vehicles.</p>
+    <p>Northern Arizona is such a diverse and beautiful State, that it draws many people to the area. This causes rental cars to be in short supply. So Flagstaff Rental Car is here to help.</p>
+    <p>We have expanded our pickup locations to include many of Northern Arizona's airports as well. This includes providing service the Flagstaff Amtrak Station.</p>
+    <p class="cta-line"><a href="tel:+19282334245">Call (928) 233-4245 for Reservations</a></p>
+  </div>
+</section>
+
+<section id="locations">
+  <div class="wrap">
+    <h2>LOCATIONS</h2><div class="rule"></div>
+    <p>We have a number of pickup locations in and around Flagstaff Arizona. The following is a current list of our locations;</p>
+    <ul class="loc">
+      <li><b><a href="https://g.page/flagstaffchevrolet?share">Flagstaff Chevrolet</a></b> — Main Flagstaff location, 1118 W. Hwy 66, Flagstaff, AZ 86001</li>
+      <li><b><a href="https://goo.gl/maps/pCXK3k64F9evYFj49">Flagstaff Pulliam Airport (KFLG)</a></b> at Wiseman Aviation FBO — 2650 W Shamrell Blvd, Flagstaff, AZ 86001</li>
+      <li><b><a href="https://goo.gl/maps/qKa9tWi1hPAqV6N59">Winslow-Lindbergh Regional Airport (KINW)</a></b> at Wiseman Aviation FBO — 1048 Airport Rd, Winslow, AZ 86047</li>
+      <li><b><a href="https://goo.gl/maps/JKyCBgRCAAWsscp36">Winslow Ford</a></b> — 840 Mikes Pike, Winslow AZ 86047</li>
+      <li><b>Grand Canyon Tusayan</b> at Grand Canyon IMAX Theater — 450 AZ-64, Grand Canyon Village, AZ 86023
+        <br>Pickup from <a href="https://goo.gl/maps/7U7q3PMwosEmzFWD6">Grand Canyon Airport (KGCN)</a> available for small fee.</li>
+      <li><b>Williams Area</b> by reservation — This includes <a href="https://goo.gl/maps/3rQDKBmYE6KtUYwh7">KCMR Clark Memorial Airport</a></li>
+      <li><b>Flagstaff Amtrak Station</b> by reservation — Call to coordinate drop off.</li>
+    </ul>
+    <p class="cta-line"><a href="tel:+19282334245">Call (928) 233-4245 for Reservations</a></p>
+  </div>
+</section>
+
+<section id="vehicles">
+  <div class="wrap">
+    <h2>FAMILY OF VEHICLES</h2><div class="rule"></div>
+    <p class="note">Pricing subject to change due to season, demand and availability. Does not include optional waiver.</p>
+    <p class="note">Rental Car Replacement Insurance Rates Available. After Hours Service Available.</p>
+    <p class="note">Note: 24 hour cancellation required otherwise a one day rental fee will be charged.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>CARS</h3>
+        <ul>
+          <li>Economy/Compact</li>
+          <li>Midsize/Intermediate</li>
+          <li>Full Size</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>SUVS</h3>
+        <ul>
+          <li>Small-Size</li>
+          <li>Mid-Size</li>
+          <li>Full-Size</li>
+          <li>Tahoe</li>
+          <li>Suburban</li>
+          <li>12 Passenger Van</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>PICKUPS</h3>
+        <ul>
+          <li>Small Pickup</li>
+          <li>Large Pickup</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>LUXURY/PREMIUM</h3>
+        <ul>
+          <li>Medium Premium/Luxury</li>
+          <li>Large Premium/Luxury</li>
+        </ul>
+      </div>
+    </div>
+    <h3 style="margin-top:26px">Fees</h3>
+    <table class="fees">
+      <tr><td>Gas if not returned filled</td><td>$15.25 per gallon</td></tr>
+      <tr><td>Collision Damage Waiver</td><td>$21 per day</td></tr>
+      <tr><td>Loss of Use waiver</td><td>$9 per day</td></tr>
+      <tr><td>Underage Fee (for drivers under 25 years old)</td><td>$22 per day</td></tr>
+      <tr><td>AZ Energy Fee</td><td>$1.49</td></tr>
+      <tr><td>Cleaning Fee</td><td>Varies depending on condition of vehicle</td></tr>
+      <tr><td>Returned in same condition as provided</td><td>$0</td></tr>
+      <tr><td>Smoking Fee (no smoking allowed — charged if car is returned with smoking smell)</td><td>Up to $300 depending on severity</td></tr>
+      <tr><td>Sales Tax</td><td>9.39%</td></tr>
+      <tr><td>ADOT Fee</td><td>5% of total bill</td></tr>
+    </table>
+    <p class="note">* Prices subject to change without notice.</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <h2>WHY RENT WITH US?</h2><div class="rule"></div>
+    <p>We are locally owned and operated. We strive to provide excellent customer service.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>COMPETITIVE PRICING</h3>
+        <p><b>No Hassle Renting</b></p>
+        <p>Renting a car shouldn't be a hassle. We strive to have competitive pricing and take to the hassle out of the process. We understand that you want to get in the car and drive. Not wait in long lines.</p>
+      </div>
+      <div class="card">
+        <img src="https://static.wixstatic.com/media/ccc4e23cc61a5f5f9f91f69f5215c95c.jpg/v1/fill/w_301,h_289,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Cars%20Formation.jpg" alt="Rental cars lined up">
+        <h3>EASY PROCESS</h3>
+        <p><b>Quick and Easy</b></p>
+        <p>Call 928-233-4245 and our friendly agents will take care of you rental needs. We rent a wide range of vehicles from compacts to SUV's.</p>
+        <p>We accept most major credit cards.</p>
+      </div>
+      <div class="card">
+        <img src="https://static.wixstatic.com/media/8a7e16921f677c2f1bf88e4f2abce4b7.jpg/v1/crop/x_0,y_1,w_1123,h_950/fill/w_301,h_255,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Shopping%20Spree.jpg" alt="Downtown shopping">
+        <h3>A CAR FOR MOST NEEDS</h3>
+        <p><b>Wide Selection</b></p>
+        <p>We understand that there may be a need for a single person to rent a car or maybe a family of 6. We try to accommodate most all needs in a friendly, no hassle manner.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>CONTACT US</h2><div class="rule"></div>
+    <div class="contact-grid">
+      <div class="card">
+        <p class="big-contact">
+          Phone: <a href="tel:+19282334245">(928) 233-4245</a><br>
+          Email: <a href="mailto:rentals@flagstaffrentalcar.com">rentals@flagstaffrentalcar.com</a><br>
+          Flagstaff Rental Car<br>
+          1118 West Route 66<br>
+          Flagstaff, AZ 86001
+        </p>
+        <!-- Contact form: point this at the free form service endpoint
+             once it's set up (Formspree), e.g.
+             action="https://formspree.io/f/xxxxxxxx" -->
+        <form class="msg" method="POST" action="https://formspree.io/f/REPLACE_WITH_FORM_ID">
+          <label for="cf-name">Name *</label>
+          <input id="cf-name" name="name" type="text" required>
+          <label for="cf-email">Email *</label>
+          <input id="cf-email" name="email" type="email" required>
+          <label for="cf-subject">Subject</label>
+          <input id="cf-subject" name="subject" type="text">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5"></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+      <div class="card" style="padding:0;overflow:hidden">
+        <iframe title="Map — Flagstaff Rental Car, 1118 W Historic Rte 66, Flagstaff, AZ 86001"
+          src="https://www.google.com/maps?q=Flagstaff%20Rental%20Car%2C%201118%20W%20Historic%20Rte%2066%2C%20Flagstaff%2C%20AZ%2086001&amp;output=embed"
+          loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    © Flagstaff Rental Car · 1118 West Route 66, Flagstaff, AZ 86001 · <a href="tel:+19282334245">(928) 233-4245</a>
+  </div>
+</footer>
+
+</body>
+</html>
